@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기",
+  "description": "30초 동안 0.8초마다 등장하는 일반 및 황금 두더지를 잡아 최고점수와 Top 3 랭킹에 도전하는 단일 파일 미니멀 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
